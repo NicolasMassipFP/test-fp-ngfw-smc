@@ -83,16 +83,19 @@ func GetIpPrefixListEntrySchemaAttributes(ctx context.Context) map[string]schema
 				int64validator.Between(-2147483648, 2147483647),
 			},
 		},
+		"name": schema.StringAttribute{
+			Optional:    true,
+			Description: "Name of the object.",
+			Validators: []validator.String{
+				stringvalidator.LengthBetween(1, 254),
+			},
+		},
 		"ne_ref": schema.StringAttribute{
 			Optional:    true,
 			Description: "This represents a network element, which is a component that has an IP address and can be part of a network. It includes a location reference.",
 			Validators: []validator.String{
 				stringvalidator.RegexMatches(regexp.MustCompile(`^https?://`), "must be an http or https URL"),
 			},
-		},
-		"rank": schema.Float64Attribute{
-			Optional:    true,
-			Description: "The rank of the access list entry.",
 		},
 		"subnet": schema.StringAttribute{
 			Optional:    true,

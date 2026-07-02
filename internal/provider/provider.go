@@ -210,6 +210,7 @@ func (p *SmcProvider) Actions(_ context.Context) []func() action.Action {
 	return []func() action.Action{
 		NewInitialContactAction,
 		NewSmcGenericAction,
+		NewSmcCustomPropertiesProfileUploadScriptAction,
 	}
 }
 

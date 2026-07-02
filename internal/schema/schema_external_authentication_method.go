@@ -140,6 +140,10 @@ func GetExternalAuthenticationMethodSchemaAttributes(ctx context.Context) map[st
 				stringvalidator.RegexMatches(regexp.MustCompile(`^https?://`), "must be an http or https URL"),
 			},
 		},
+		"sso_single_logout": schema.BoolAttribute{
+			Optional:    true,
+			Description: "If true, logging out terminates the user's session at the identity provider, which signs the user out of every other application using the same provider. Meaningful only for OIDC and SAML methods; ignored for others. Default: false.",
+		},
 		"system": schema.BoolAttribute{
 			Computed:    true,
 			Description: "Indicates if the element is a System element. This field is not required.",

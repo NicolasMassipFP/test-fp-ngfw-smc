@@ -56,6 +56,10 @@ func GetAsPathAccessListEntrySchemaAttributes(ctx context.Context) map[string]sc
 			stringvalidator.OneOf("continue", "jump", "allow", "discard", "refuse", "block_list", "terminate", "apply_vpn", "enforce_vpn", "forward_vpn", "use_vpn", "inherit", "do_not_inspect", "no", "allow_after", "deny", "permit", "forward", "forced_next_hop", "explicit_proxy_jump"),
 		},
 	},
+		"comment": schema.StringAttribute{
+			Optional:    true,
+			Description: "An optional comment for the element. This field is not required.",
+		},
 		"expression": schema.StringAttribute{
 			Optional:    true,
 			Description: "The expression that defines the AS path access list entry.",
@@ -67,9 +71,12 @@ func GetAsPathAccessListEntrySchemaAttributes(ctx context.Context) map[string]sc
 				int64validator.Between(-2147483648, 2147483647),
 			},
 		},
-		"rank": schema.Float64Attribute{
+		"name": schema.StringAttribute{
 			Optional:    true,
-			Description: "The rank of the access list entry.",
+			Description: "Name of the object.",
+			Validators: []validator.String{
+				stringvalidator.LengthBetween(1, 254),
+			},
 		},
 	}
 	if !useHcl2 {

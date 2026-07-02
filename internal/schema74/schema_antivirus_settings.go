@@ -30,7 +30,6 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/resource/schema/stringplanmodifier"
 	"github.com/hashicorp/terraform-plugin-framework/schema/validator"
 	"github.com/hashicorp/terraform-plugin-framework/types"
-	"github.com/terraform-providers/terraform-provider-smc/internal/smcvalidator"
 	"regexp"
 
 	"github.com/terraform-providers/terraform-provider-smc/internal/common"
@@ -55,13 +54,6 @@ func GetAntivirusSettingsSchemaAttributes(ctx context.Context) map[string]schema
 		Optional:    true,
 		Description: "Indicates whether the antivirus feature is enabled on the firewall element.",
 	},
-		"antivirus_http_proxy": schema.StringAttribute{
-			Optional:    true,
-			Description: "The HTTP Proxy address used for antivirus updates.",
-			Validators: []validator.String{
-				smcvalidator.FQDN(),
-			},
-		},
 		"antivirus_http_proxy_enabled": schema.BoolAttribute{
 			Optional:    true,
 			Description: "Indicates whether the HTTP Proxy is enabled for antivirus updates. By default, it is not enabled.",

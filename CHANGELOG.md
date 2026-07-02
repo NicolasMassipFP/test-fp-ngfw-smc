@@ -1,3 +1,17 @@
+## 1.760.0 (2026-07-02)
+
+- SMC-66510 Failed to upgrade modem interface in 7.6.0
+- SMC-66522 Other plugin-framework providers (e.g. `hashicorp/aws`) appear to tolerate unknown values in `Configure()`
+- SMC-66923
+- SMC-67098 Fix problem with new added Suite when running test with official provider
+- SMC-66708 example: disable all VPN endpoints using smc_internal_endpoint
+- SMC-66726 Create examples of Custom Properties Profile elements
+- SMC-66673 Failed to search element (401) when using SMC in Cloud + HTTPS
+- SMC-66492: Setup Terraform provider version 0.760.0 (API model 7.6.0)
+- SMC-67217 make[1]: Leaving directory '/home/tf-user/tf/examples/engines/engine_properties/custom_properties_profile'
+- SMC-65489 Replace symbolic links with flat files when publishing examples to public repository
+- SMC-67171 Publish to public repository without main branch or pull request
+
 ## 1.750.0 (2026-06-23)
 
 Targets SMC API **7.5 / 7.5.0** (base path `/7.4/` → `/7.5/`). Main changes vs 7.4.1:
@@ -62,8 +76,6 @@ Targets SMC API **7.4 / 7.4.1**. First production-ready release covering:
 - `smc_href` / `smc_sub_href` – element lookup by type and name pattern
 - `smc_command` – generic engine actions (initial contact, bind license, policy upload/refresh, backup, reboot, go offline/online/standby)
 - `smc_initial_contact` – node bootstrapping (SSH, root password, timezone, keyboard layout)
-
----
 
 ## 0.0.3 (2026-03-18)
 "development version"

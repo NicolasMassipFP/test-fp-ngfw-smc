@@ -96,10 +96,6 @@ func GetFileSystemSpaceTestSchemaAttributes(ctx context.Context) map[string]sche
 			Optional:    true,
 			Description: "Indicates whether the test is executed when the engine is online or not.",
 		},
-		"snmp_notification": schema.BoolAttribute{
-			Optional:    true,
-			Description: "Indicates whether an SNMP notification is sent if the test fails.",
-		},
 		"standby_state": schema.BoolAttribute{
 			Optional:    true,
 			Description: "Indicates whether the test is executed when the engine is in standby state or not.",

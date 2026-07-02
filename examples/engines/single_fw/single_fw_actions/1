@@ -1,0 +1,655 @@
+OpenTofu encountered problems during initialization, including problems
+with the configuration, described below.
+
+The OpenTofu configuration must be valid before initialization so that
+OpenTofu can determine which modules and providers need to be installed.
+
+Error: Unsupported block type
+
+  on main.tf line 64, in resource "smc_single_fw" "tf_single_fw":
+  64:     action_trigger {
+
+Blocks of type "action_trigger" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 64, in resource "smc_single_fw" "tf_single_fw":
+  64:     action_trigger {
+
+Blocks of type "action_trigger" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 64, in resource "smc_single_fw" "tf_single_fw":
+  64:     action_trigger {
+
+Blocks of type "action_trigger" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 64, in resource "smc_single_fw" "tf_single_fw":
+  64:     action_trigger {
+
+Blocks of type "action_trigger" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 64, in resource "smc_single_fw" "tf_single_fw":
+  64:     action_trigger {
+
+Blocks of type "action_trigger" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 64, in resource "smc_single_fw" "tf_single_fw":
+  64:     action_trigger {
+
+Blocks of type "action_trigger" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 64, in resource "smc_single_fw" "tf_single_fw":
+  64:     action_trigger {
+
+Blocks of type "action_trigger" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 64, in resource "smc_single_fw" "tf_single_fw":
+  64:     action_trigger {
+
+Blocks of type "action_trigger" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 64, in resource "smc_single_fw" "tf_single_fw":
+  64:     action_trigger {
+
+Blocks of type "action_trigger" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 87:
+  87: action "smc_initial_contact" "tf_single_fw_contact" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 87:
+  87: action "smc_initial_contact" "tf_single_fw_contact" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 87:
+  87: action "smc_initial_contact" "tf_single_fw_contact" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 87:
+  87: action "smc_initial_contact" "tf_single_fw_contact" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 87:
+  87: action "smc_initial_contact" "tf_single_fw_contact" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 87:
+  87: action "smc_initial_contact" "tf_single_fw_contact" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 87:
+  87: action "smc_initial_contact" "tf_single_fw_contact" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 87:
+  87: action "smc_initial_contact" "tf_single_fw_contact" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 87:
+  87: action "smc_initial_contact" "tf_single_fw_contact" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 100:
+ 100: action "smc_command" "bind_license" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 100:
+ 100: action "smc_command" "bind_license" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 100:
+ 100: action "smc_command" "bind_license" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 100:
+ 100: action "smc_command" "bind_license" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 100:
+ 100: action "smc_command" "bind_license" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 100:
+ 100: action "smc_command" "bind_license" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 100:
+ 100: action "smc_command" "bind_license" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 100:
+ 100: action "smc_command" "bind_license" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 100:
+ 100: action "smc_command" "bind_license" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 118:
+ 118: action "smc_command" "upload" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 118:
+ 118: action "smc_command" "upload" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 118:
+ 118: action "smc_command" "upload" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 118:
+ 118: action "smc_command" "upload" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 118:
+ 118: action "smc_command" "upload" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 118:
+ 118: action "smc_command" "upload" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 118:
+ 118: action "smc_command" "upload" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 118:
+ 118: action "smc_command" "upload" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 118:
+ 118: action "smc_command" "upload" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 132:
+ 132: action "smc_command" "sginfo" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 132:
+ 132: action "smc_command" "sginfo" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 132:
+ 132: action "smc_command" "sginfo" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 132:
+ 132: action "smc_command" "sginfo" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 132:
+ 132: action "smc_command" "sginfo" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 132:
+ 132: action "smc_command" "sginfo" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 132:
+ 132: action "smc_command" "sginfo" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 132:
+ 132: action "smc_command" "sginfo" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 132:
+ 132: action "smc_command" "sginfo" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 156:
+ 156: action "smc_command" "change_state" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 156:
+ 156: action "smc_command" "change_state" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 156:
+ 156: action "smc_command" "change_state" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 156:
+ 156: action "smc_command" "change_state" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 156:
+ 156: action "smc_command" "change_state" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 156:
+ 156: action "smc_command" "change_state" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 156:
+ 156: action "smc_command" "change_state" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 156:
+ 156: action "smc_command" "change_state" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 156:
+ 156: action "smc_command" "change_state" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 175:
+ 175: action "smc_command" "backup_now" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 175:
+ 175: action "smc_command" "backup_now" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 175:
+ 175: action "smc_command" "backup_now" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 175:
+ 175: action "smc_command" "backup_now" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 175:
+ 175: action "smc_command" "backup_now" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 175:
+ 175: action "smc_command" "backup_now" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 175:
+ 175: action "smc_command" "backup_now" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 175:
+ 175: action "smc_command" "backup_now" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 175:
+ 175: action "smc_command" "backup_now" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 183:
+ 183: action "smc_command" "restart_web_access" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 183:
+ 183: action "smc_command" "restart_web_access" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 183:
+ 183: action "smc_command" "restart_web_access" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 183:
+ 183: action "smc_command" "restart_web_access" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 183:
+ 183: action "smc_command" "restart_web_access" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 183:
+ 183: action "smc_command" "restart_web_access" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 183:
+ 183: action "smc_command" "restart_web_access" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 183:
+ 183: action "smc_command" "restart_web_access" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 183:
+ 183: action "smc_command" "restart_web_access" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 197:
+ 197: action "smc_command" "refresh_admin_domain_policy" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 197:
+ 197: action "smc_command" "refresh_admin_domain_policy" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 197:
+ 197: action "smc_command" "refresh_admin_domain_policy" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 197:
+ 197: action "smc_command" "refresh_admin_domain_policy" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 197:
+ 197: action "smc_command" "refresh_admin_domain_policy" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 197:
+ 197: action "smc_command" "refresh_admin_domain_policy" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 197:
+ 197: action "smc_command" "refresh_admin_domain_policy" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 197:
+ 197: action "smc_command" "refresh_admin_domain_policy" {
+
+Blocks of type "action" are not expected here.
+
+
+Error: Unsupported block type
+
+  on main.tf line 197:
+ 197: action "smc_command" "refresh_admin_domain_policy" {
+
+Blocks of type "action" are not expected here.
+
+make[1]: *** [Makefile:11: init-dev] Error 1
+make: *** [Makefile:57: test-lifecycle] Error 2

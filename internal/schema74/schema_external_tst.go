@@ -96,10 +96,6 @@ func GetExternalTestSchemaAttributes(ctx context.Context) map[string]schema.Attr
 				int64validator.Between(-2147483648, 2147483647),
 			},
 		},
-		"snmp_notification": schema.BoolAttribute{
-			Optional:    true,
-			Description: "Indicates whether an SNMP notification is sent if the test fails.",
-		},
 		"standby_state": schema.BoolAttribute{
 			Optional:    true,
 			Description: "Indicates whether the test is executed when the engine is in standby state or not.",

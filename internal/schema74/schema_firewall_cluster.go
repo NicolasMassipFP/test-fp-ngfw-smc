@@ -424,23 +424,6 @@ func GetFirewallClusterSchemaAttributes(ctx context.Context) map[string]schema.A
 			Description: "URI of the non-decrypted TLS server credentials.",
 			ElementType: types.StringType,
 		},
-		"opcua_client_x509_credentials": schema.ListAttribute{
-			Optional:    true,
-			Description: "URI of the TLS Server Credentials.",
-			ElementType: types.StringType,
-		},
-		"opcua_decryption_mode": schema.StringAttribute{
-			Optional:    true,
-			Description: "The OPCUA Decryption Mode. 'none' no decryption, 'transparent' transparent decryption, require to set 'opcua_client_x509_credentials' and 'opcua_server_x509_credentials', 'proxy' proxy ( man in the middle ) decryption. require to set opcua_proxy_ca_credendials",
-			Validators: []validator.String{
-				stringvalidator.OneOf("none", "transparent", "proxy"),
-			},
-		},
-		"opcua_server_x509_credentials": schema.ListAttribute{
-			Optional:    true,
-			Description: "URI of the OPC UA TLS Server Credentials.",
-			ElementType: types.StringType,
-		},
 		"passive_discard_mode": schema.BoolAttribute{
 			Optional:    true,
 			Description: "Indicates whether the Passive Discard Mode is enabled. If true, it does not stop matching connections but creates a special log entry Terminate (passive) for testing purposes.",
@@ -794,12 +777,6 @@ func getFirewallClusterSchemaBlocksInternal(ctx context.Context) map[string]sche
 			CustomType:  customfield.NewNestedObjectType[NtpSettingsResourceModel](ctx),
 			Attributes:  GetNtpSettingsSchemaAttributes(ctx),
 			Blocks:      GetNtpSettingsSchemaBlocks(ctx),
-		},
-		"opcua_proxy_ca_credentials": schema.SingleNestedBlock{
-			Description: "This represents a wrapper for TLS Client protection settings, including proxy usage and trusted certificate authorities.",
-			CustomType:  customfield.NewNestedObjectType[TlsClientProtectionWrapperResourceModel](ctx),
-			Attributes:  GetTlsClientProtectionWrapperSchemaAttributes(ctx),
-			Blocks:      GetTlsClientProtectionWrapperSchemaBlocks(ctx),
 		},
 		"physical_interfaces": schema.ListNestedBlock{
 			NestedObject: schema.NestedBlockObject{

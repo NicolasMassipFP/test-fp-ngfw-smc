@@ -6,7 +6,7 @@ description: Automate Forcepoint NGFW configuration deployment though SMC using 
 # Forcepoint NGFW SMC - Terraform Provider
 
 Automate Forcepoint NGFW configuration deployment though SMC using
-terraform. 
+terraform.
 
 ## Table of content
 
@@ -30,14 +30,14 @@ terraform {
   required_providers {
     smc = {
       source  = "forcepoint-nsp/fp-ngfw-smc"
-      version = "1.750.0"
+      version = "1.760.1"
     }
   }
 
   provider "smc" {
     url          = "https://mysmc:8082"
     api_key      = "xxxxxxxxxxxxxxxxx"
-    api_version  = "7.5"
+    api_version  = "7.6"
     trusted_cert = "./mycert.pem"
     verify_ssl   = true
   }
@@ -60,7 +60,7 @@ terraform {
 ## Provider version for SMC 7.3
 
 SMC 7.3 is not officially supported, but terraform provider for SMC
-7.4 works reasonbly well with it. 
+7.4 works reasonbly well with it.
 
 Use latest fp-ngfw-smc terraform version 1.74x.y **setup with SMC API 7.3**
 
@@ -80,3 +80,8 @@ Use latest fp-ngfw-smc terraform version 1.75x.y
 
 > default SMC API version used by latest provider 1.75x.y is SMC API 7.5.
 
+## Provider version for SMC 7.6
+
+Use latest fp-ngfw-smc terraform version 1.76x.y
+
+> default SMC API version used by latest provider 1.76x.y is SMC API 7.6.
