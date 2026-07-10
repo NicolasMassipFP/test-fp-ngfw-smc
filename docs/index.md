@@ -74,9 +74,3 @@ Use latest fp-ngfw-smc terraform version 1.74x.y
 
 > default SMC API version used by latest provider 1.74x.y is SMC API 7.4.
 
-## Provider version for SMC 7.5
-
-Use latest fp-ngfw-smc terraform version 1.75x.y
-
-> default SMC API version used by latest provider 1.75x.y is SMC API 7.5.
-

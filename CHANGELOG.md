@@ -1,3 +1,10 @@
+## 1.750.1 (2026-07-10)
+
+- SMC-67098 Fix problem with new added Suite when running test with official provider
+- SMC-66708 example: disable all VPN endpoints using smc_internal_endpoint
+- SMC-66726 Create examples of Custom Properties Profile elements
+- SMC-67171 Publish to public repository without main branch or pull request
+
 ## 1.750.0 (2026-06-23)
 
 Targets SMC API **7.5 / 7.5.0** (base path `/7.4/` → `/7.5/`). Main changes vs 7.4.1:
