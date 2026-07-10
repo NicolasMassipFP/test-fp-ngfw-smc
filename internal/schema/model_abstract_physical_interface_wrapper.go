@@ -40,6 +40,5 @@ type AbstractPhysicalInterfaceWrapperResourceModel struct {
 	TunnelInterface      *TunnelInterfaceResourceModel              `tfsdk:"tunnel_interface" json:"tunnel_interface,optional,omitempty" `
 	VirtualVlanInterface *VirtualVlanPhysicalInterfaceResourceModel `tfsdk:"virtual_vlan_interface" json:"virtual_vlan_interface,optional,omitempty" `
 	VlanInterface        *VlanPhysicalInterfaceResourceModel        `tfsdk:"vlan_interface" json:"vlan_interface,optional,omitempty" `
-	VpnBrokerInterface   *VpnBrokerInterfaceResourceModel           `tfsdk:"vpn_broker_interface" json:"vpn_broker_interface,optional,omitempty" `
 	WirelessInterface    *WirelessPhysicalInterfaceResourceModel    `tfsdk:"wireless_interface" json:"wireless_interface,optional,omitempty" `
 }

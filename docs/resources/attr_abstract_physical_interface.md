@@ -23,6 +23,5 @@ description: |-
 - `tunnel_interface` (Single Block, see [here](attr_tunnel_interface.md)) 
 - `virtual_vlan_interface` (Single Block, see [here](attr_virtual_vlan_physical_interface.md)) 
 - `vlan_interface` (Single Block, see [here](attr_vlan_physical_interface.md)) 
-- `vpn_broker_interface` (Single Block, see [here](vpn_broker_interface.md)) 
 - `wireless_interface` (Single Block, see [here](attr_wireless_physical_interface.md)) 
 

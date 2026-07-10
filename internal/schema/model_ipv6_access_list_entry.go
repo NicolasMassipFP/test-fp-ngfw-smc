@@ -22,6 +22,7 @@ import (
 	"fmt"
 	"github.com/hashicorp/terraform-plugin-framework/types"
 	"github.com/terraform-providers/terraform-provider-smc/internal/customfield"
+	"net/netip"
 )
 
 // to avoid import errors if unused
@@ -43,5 +44,9 @@ func (r *Ipv6AccessListEntryResourceModel) GetSliceIds(ctx context.Context) []st
 	if r.Subnet.IsNull() || r.Subnet.IsUnknown() {
 		return nil
 	}
-	return []string{r.Subnet.String()}
+	raw := r.Subnet.ValueString()
+	if p, err := netip.ParsePrefix(raw); err == nil {
+		return []string{p.String()}
+	}
+	return []string{raw}
 }

@@ -10,6 +10,7 @@ data "smc_href" "user_password_auth_method" {
 
 resource "smc_active_directory_server" "ad" {
   address                       = "myad.example.com"
+  auth_ipaddress                = "10.1.2.3"
   comment                       = var.resource_comment
   auth_port                     = 1812
   base_dn                       = "dc=example,dc=com"

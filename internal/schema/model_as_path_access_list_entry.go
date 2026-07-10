@@ -42,5 +42,5 @@ func (r *AsPathAccessListEntryResourceModel) GetSliceIds(ctx context.Context) []
 	if r.Expression.IsNull() || r.Expression.IsUnknown() {
 		return nil
 	}
-	return []string{r.Expression.String()}
+	return []string{r.Expression.ValueString()}
 }

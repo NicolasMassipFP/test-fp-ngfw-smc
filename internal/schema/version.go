@@ -17,4 +17,4 @@
 package schema
 
 const DefaultAPIVersion = "7.4"
-const ProviderVersion = "1.741.0"
+const ProviderVersion = "1.741.1"

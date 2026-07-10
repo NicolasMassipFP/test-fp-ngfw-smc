@@ -42,5 +42,5 @@ func (r *CommunityAccessListEntryResourceModel) GetSliceIds(ctx context.Context)
 	if r.Community.IsNull() || r.Community.IsUnknown() {
 		return nil
 	}
-	return []string{r.Community.String()}
+	return []string{r.Community.ValueString()}
 }

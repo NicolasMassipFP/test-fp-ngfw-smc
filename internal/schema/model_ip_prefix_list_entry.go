@@ -45,5 +45,5 @@ func (r *IpPrefixListEntryResourceModel) GetSliceIds(ctx context.Context) []stri
 	if r.Subnet.IsNull() || r.Subnet.IsUnknown() {
 		return nil
 	}
-	return []string{r.Subnet.String()}
+	return []string{r.Subnet.ValueString()}
 }

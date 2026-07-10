@@ -11,7 +11,7 @@ This represents an internal endpoint for VPN connections, supporting both tunnel
 
 ## Examples
 
-- see [here](https://github.com/Forcepoint-NSP/terraform-provider-fp-ngfw-smc/blob/release/1.741.0/examples/sdwan/policy_based_vpn/central_gateway_node/main.tf) for a minimal example
+- see [here](https://github.com/Forcepoint-NSP/terraform-provider-fp-ngfw-smc/blob/release/1.741.1/examples/sdwan/policy_based_vpn/central_gateway_node/main.tf) for a minimal example
 
 This example creates an internal endpoint (used for VPN or routing) tied to a single firewall.
 
@@ -23,6 +23,48 @@ resource "smc_internal_endpoint" "ep_212_20_1_1" {
   ipsec_vpn = true
 }
 ```
+
+### Disabling all VPN endpoints of an engine
+
+SMC creates a VPN internal endpoint for every VPN-eligible interface and enables
+it by default. To disable them all while keeping the Terraform state consistent,
+declare one `smc_internal_endpoint` per interface with `enabled = false`. Using
+`for_each` avoids repeating the resource block:
+
+```hcl
+locals {
+  # Static interfaces: key = IP address (SMC names the endpoint after the IP).
+  static_interfaces = {
+    "192.168.1.1" = { interface_id = 1, nicid = 1, network = "192.168.1.0/24" }
+  }
+  # Dynamic (DHCP) interfaces: key = physical_interface name (SMC names the
+  # endpoint after the interface). The name set on the physical_interface block
+  # must match this key exactly.
+  dynamic_interfaces = {
+    "First DHCP Interface"  = { interface_id = 2, nicid = 2, dynamic_index = 1 }
+    "Second DHCP Interface" = { interface_id = 3, nicid = 3, dynamic_index = 2 }
+  }
+}
+
+resource "smc_internal_endpoint" "disabled" {
+  for_each = toset(concat(keys(local.static_interfaces), keys(local.dynamic_interfaces)))
+
+  id        = format("%s#*/internal_endpoint/%s", smc_single_fw.tf_single_fw.link.internal_gateway, each.key)
+  enabled   = false
+  ipsec_vpn = true
+}
+```
+
+This is the idiomatic Terraform approach: the desired state (`enabled = false`) is
+declared once and Terraform enforces it on every subsequent apply, so no manual
+re-disabling is needed if another attribute changes later.
+
+For dynamic interfaces, the endpoint name in SMC is derived from the
+`physical_interface.name` attribute. If the name format differs on your SMC
+version (e.g. `"Interface 2 (DHCP)"`), check with a direct API call:
+`GET <smc>/internal_gateway/<id>/internal_endpoint` and inspect the `name` field.
+
+- see [here](https://github.com/Forcepoint-NSP/terraform-provider-fp-ngfw-smc/blob/release/1.741.1/examples/sdwan/internal_endpoint_all_disabled/main.tf) for a full example.
 
 
 ## Simple Attributes

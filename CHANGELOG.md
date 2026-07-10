@@ -1,3 +1,33 @@
+## 1.741.1 (2026-07-10)
+
+- SMC-65583: Fix release commit message format
+- Bump version to 1.741.1
+- add_policy_examples
+- SMC-64518 ipv6_access_list_entry subnet normalization
+- fix_zod_underscore
+- oneof_validation
+- SMC-64619_mandatory_params
+- SMC-65943: Publish SMC Terraform Provider to the OpenTofu Registry
+- SMC-64621-validation-format
+- SMC-64622-name-enum-validation
+- SMC-64622 name length constraints
+- SMC-64622-name-enum-validation fix examples
+- SMC-65981 Suites to cover error/valid cases with added validation for some field (codegen/src/tfsmcgen/validator_utils.py)
+- make terraform provider debuggable
+- SMC-65865 Check with IA support of OpenTofu
+- Fix issue with opentofu tests
+- SMC-65988 Drop unused jfrog/artifactory provider from QA terraform configs
+- SMC-65995 Resource 'http://demo.example.com:32801/7.4/elements/fw_policy/1000051' has dependencies and cannot be deleted now: delete fw_policy failed (policy upload task)
+- SMC-65918-validation-anyof-contd
+- SMC-65918-validation-anyof-contd
+- SMC-66066-replace-provider
+- SMC-66527 [BP: SMC-66510/7.4.2] Failed to upgrade modem interface in 7.6.0
+- SMC-66571 [BP: SMC-66522/7.4.2] Other plugin-framework providers (e.g. `hashicorp/aws`) appear to tolerate unknown values in `Configure()`
+- SMC-66708 example: disable all VPN endpoints using smc_internal_endpoint
+- SMC-66673 Failed to search element (401) when using SMC in Cloud + HTTPS
+- SMC-66726 Create examples of Custom Properties Profile elements
+- SMC-67171 Publish to public repository without main branch or pull request
+
 ## 1.741.0 (2026-03-23)
 
 Targets SMC API **7.4 / 7.4.1**. First production-ready release covering:

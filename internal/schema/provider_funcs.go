@@ -27,361 +27,361 @@ import (
 // Resources returns the list of resources supported by this provider.
 func GetResources(_ context.Context) []func() resource.Resource {
 	resources := []func() resource.Resource{
-		NewBackupTaskResource,
-		NewFirewallTemplatePolicyResource,
-		NewBgpPeeringResource,
-		NewExternalEndpointResource,
-		NewRpcServiceResource,
-		NewVpnSiteResource,
-		NewActiveDirectoryServerResource,
-		NewRouteBasedVpnTunnelResource,
-		NewInterfaceZoneResource,
-		NewExternalGatewayResource,
-		NewExternalAuthenticationMethodResource,
-		NewBgpConnectionProfileResource,
-		NewIpListResource,
-		NewExternalBgpPeerResource,
-		NewCommunityAccessListResource,
-		NewFirewallPolicyResource,
-		NewUdpServiceGroupResource,
-		NewRouteMapRuleResource,
-		NewLdapServerResource,
-		NewIpv6AccessListResource,
-		NewHostResource,
-		NewSingleContactAddressResource,
-		NewPimIpv4InterfaceSettingsResource,
-		NewSingleFirewallResource,
-		NewRouteBasedVpnTunnelGroupResource,
-		NewOspfv2DomainSettingsResource,
-		NewLogServerResource,
-		NewIpv6AccessRuleResource,
-		NewGroupResource,
-		NewIpv4NatRuleResource,
-		NewBrokerDomainConfigFileResource,
-		NewPimIpv4ProfileResource,
-		NewBgpProfileResource,
-		NewAddressRangeResource,
-		NewAliasResource,
 		NewRoutingNodeResource,
-		NewIcmpServiceGroupResource,
-		NewRouterResource,
-		NewIpAddressListResource,
-		NewServiceGroupResource,
-		NewLocationResource,
-		NewRpcServiceGroupResource,
-		NewIpPrefixListResource,
-		NewTcpServiceGroupResource,
-		NewIcmpServiceResource,
-		NewTcpServiceResource,
-		NewFirewallClusterResource,
-		NewDhcpServerResource,
-		NewOspfv2KeyChainResource,
-		NewRouteMapPolicyResource,
-		NewIpv6PrefixListResource,
-		NewGatewayNodeResource,
-		NewOspfv2ProfileResource,
-		NewExternalDnsServerResource,
-		NewNtpServerResource,
-		NewMatchExpressionResource,
-		NewProxyServerResource,
-		NewOutboundMultiLinkResource,
-		NewStaticNetlinkResource,
-		NewIpv4AccessRuleResource,
-		NewVpnBrokerInterfaceResource,
-		NewSmtpServerResource,
-		NewInternalUserResource,
-		NewIpServiceGroupResource,
-		NewTacacsServerResource,
-		NewElasticsearchClusterResource,
-		NewBrokerDomainResource,
-		NewIpServiceResource,
-		NewVpnProfileResource,
-		NewIpAccessListResource,
-		NewExpressionResource,
-		NewSubFirewallPolicyResource,
-		NewAsPathAccessListResource,
-		NewOspfv2AreaResource,
-		NewAdministrationDomainResource,
-		NewIcapServerResource,
 		NewUdpServiceResource,
-		NewInternalEndpointResource,
-		NewAutonomousSystemResource,
+		NewSubFirewallPolicyResource,
+		NewOspfv2AreaResource,
+		NewIpv6AccessListResource,
+		NewExpressionResource,
+		NewElasticsearchClusterResource,
+		NewBgpConnectionProfileResource,
+		NewIpPrefixListResource,
+		NewRpcServiceResource,
 		NewLogicalInterfaceResource,
-		NewDomainNameResource,
-		NewPolicyBasedVpnResource,
-		NewInternalGatewayResource,
-		NewGatewayTunnelResource,
-		NewExtendedCommunityAccessListResource,
-		NewOspfv2InterfaceSettingsResource,
-		NewNetworkResource,
+		NewIcmpServiceResource,
+		NewIpAddressListResource,
+		NewIpv6PrefixListResource,
+		NewAliasResource,
+		NewProxyServerResource,
+		NewRouteMapRuleResource,
+		NewInterfaceZoneResource,
+		NewIpv4NatRuleResource,
+		NewIpAccessListResource,
+		NewVpnBrokerInterfaceResource,
 		NewIcmpv6ServiceResource,
+		NewIpServiceGroupResource,
+		NewSingleFirewallResource,
+		NewPimIpv4ProfileResource,
+		NewNetworkResource,
+		NewDomainNameResource,
 		NewIgmpQuerierSettingsResource,
+		NewGatewayTunnelResource,
+		NewTcpServiceGroupResource,
+		NewExternalDnsServerResource,
+		NewOspfv2KeyChainResource,
+		NewIpv6AccessRuleResource,
+		NewIpServiceResource,
+		NewExtendedCommunityAccessListResource,
+		NewInternalEndpointResource,
+		NewActiveDirectoryServerResource,
+		NewGroupResource,
+		NewPimIpv4InterfaceSettingsResource,
+		NewExternalAuthenticationMethodResource,
+		NewRouteBasedVpnTunnelGroupResource,
+		NewCommunityAccessListResource,
+		NewHostResource,
+		NewServiceGroupResource,
+		NewIpListResource,
+		NewInternalGatewayResource,
+		NewOspfv2DomainSettingsResource,
+		NewBgpPeeringResource,
+		NewFirewallClusterResource,
+		NewSmtpServerResource,
+		NewUdpServiceGroupResource,
+		NewOspfv2InterfaceSettingsResource,
+		NewBrokerDomainConfigFileResource,
+		NewLogServerResource,
+		NewExternalGatewayResource,
+		NewAddressRangeResource,
+		NewFirewallPolicyResource,
+		NewVpnProfileResource,
+		NewAutonomousSystemResource,
+		NewSingleContactAddressResource,
+		NewBackupTaskResource,
+		NewExternalBgpPeerResource,
+		NewCustomPropertiesProfileResource,
+		NewExternalEndpointResource,
+		NewRpcServiceGroupResource,
+		NewInternalUserResource,
+		NewTacacsServerResource,
+		NewRouteMapPolicyResource,
+		NewAsPathAccessListResource,
+		NewMatchExpressionResource,
+		NewNtpServerResource,
+		NewPolicyBasedVpnResource,
+		NewFirewallTemplatePolicyResource,
+		NewLdapServerResource,
+		NewRouterResource,
+		NewStaticNetlinkResource,
+		NewGatewayNodeResource,
+		NewBgpProfileResource,
+		NewOutboundMultiLinkResource,
+		NewDhcpServerResource,
+		NewOspfv2ProfileResource,
+		NewTcpServiceResource,
+		NewIpv4AccessRuleResource,
+		NewBrokerDomainResource,
+		NewLocationResource,
+		NewVpnSiteResource,
+		NewIcapServerResource,
+		NewAdministrationDomainResource,
+		NewRouteBasedVpnTunnelResource,
+		NewIcmpServiceGroupResource,
 	}
 	if config.IsExperimentalEnabled() {
-		resources = append(resources, NewStringSituationParameterValueResource)
-		resources = append(resources, NewSshProfileResource)
-		resources = append(resources, NewAlertPolicyResource)
-		resources = append(resources, NewBooleanSituationParameterValueResource)
-		resources = append(resources, NewEcaStringSituationParameterValueResource)
-		resources = append(resources, NewVirtualResourceResource)
-		resources = append(resources, NewVpnTrafficSelectorResource)
-		resources = append(resources, NewIntegerSituationParameterValueResource)
-		resources = append(resources, NewFilterSituationParameterValueResource)
-		resources = append(resources, NewTrustedUpdateCertificateResource)
-		resources = append(resources, NewInternalFileResource)
-		resources = append(resources, NewIpsPolicyResource)
-		resources = append(resources, NewLogServersAliasResource)
-		resources = append(resources, NewPdfTemplateResource)
-		resources = append(resources, NewCorrelationSituationContextResource)
-		resources = append(resources, NewApplicationTagResource)
-		resources = append(resources, NewSubIpv6FirewallPolicyResource)
-		resources = append(resources, NewDynamicNetlinkResource)
-		resources = append(resources, NewExternalLdapUserResource)
-		resources = append(resources, NewStringListSituationParameterValueResource)
-		resources = append(resources, NewCorrelationSituationResource)
-		resources = append(resources, NewEcaApplicationUsageGroupTagResource)
-		resources = append(resources, NewIpsTemplatePolicyResource)
-		resources = append(resources, NewConfigurationSituationParameterValueResource)
-		resources = append(resources, NewInterfaceNicXNetAliasResource)
-		resources = append(resources, NewEcaUserDomainResource)
-		resources = append(resources, NewLdaplessUserGroupResource)
-		resources = append(resources, NewValidmVpnDhcpAddressPoolsAliasResource)
-		resources = append(resources, NewLayer2FirewallNodeResource)
-		resources = append(resources, NewSubLayer2PolicyResource)
-		resources = append(resources, NewExportLogTaskResource)
-		resources = append(resources, NewLinkTypeResource)
-		resources = append(resources, NewTlsMatchSituationContextResource)
-		resources = append(resources, NewClientGatewayResource)
-		resources = append(resources, NewValidmVpnDhcpServersAliasResource)
-		resources = append(resources, NewDynamicInterfaceAliasResource)
-		resources = append(resources, NewNotSpecificPlatformTagResource)
-		resources = append(resources, NewSituationParameterResource)
-		resources = append(resources, NewSslVpnv2PortalPolicyResource)
-		resources = append(resources, NewTrustedUpdateCertificateAuthorityResource)
-		resources = append(resources, NewCertificateRenewalSystemTaskResource)
-		resources = append(resources, NewSpecificSoftwareTagResource)
-		resources = append(resources, NewCountryIpListResource)
-		resources = append(resources, NewOpaqueSituationParameterValueResource)
-		resources = append(resources, NewIpListGroupTagResource)
-		resources = append(resources, NewSidewinderLoggingProfileSettingsResource)
-		resources = append(resources, NewLogicalOperatorSituationParameterValueResource)
-		resources = append(resources, NewSubIpsPolicyResource)
-		resources = append(resources, NewApplicationUsageTagResource)
-		resources = append(resources, NewBinarySituationParameterValueResource)
-		resources = append(resources, NewExternalLdapUserGroupResource)
-		resources = append(resources, NewTrustedCertificateAuthorityResource)
-		resources = append(resources, NewReferenceSituationParameterValueResource)
-		resources = append(resources, NewSslVpnIconFileResource)
-		resources = append(resources, NewSslVpnPortalResource)
-		resources = append(resources, NewWebauthHtmlPageResource)
-		resources = append(resources, NewLocalClusterNdiOnlyAliasResource)
-		resources = append(resources, NewSnortConfigFileResource)
-		resources = append(resources, NewSigningCertificateAuthorityResource)
-		resources = append(resources, NewLocalClusterDynamicInterfaceAliasResource)
-		resources = append(resources, NewRadiusServerResource)
-		resources = append(resources, NewVulnerabilityTypeTagResource)
-		resources = append(resources, NewThirdPartyProbingProfileResource)
-		resources = append(resources, NewImageFileResource)
-		resources = append(resources, NewSituationTagResource)
-		resources = append(resources, NewL2InterfacePolicyResource)
-		resources = append(resources, NewAccessControlListResource)
-		resources = append(resources, NewApplicationExpressionSituationParameterValueResource)
-		resources = append(resources, NewSituationGroupTagResource)
-		resources = append(resources, NewLocalClusterNdiForMgtAliasResource)
-		resources = append(resources, NewManagementServersAliasResource)
-		resources = append(resources, NewCountryIpListGroupTagResource)
-		resources = append(resources, NewTrafficCaptureTaskResource)
-		resources = append(resources, NewHardwareTagResource)
-		resources = append(resources, NewMiniReportResource)
-		resources = append(resources, NewLocalClusterNdiIpv6OnlyAliasResource)
-		resources = append(resources, NewFilterExpressionTagResource)
-		resources = append(resources, NewQosPolicyResource)
-		resources = append(resources, NewFileFilteringCompatibilityTagResource)
-		resources = append(resources, NewDnsRelayProfileResource)
-		resources = append(resources, NewTrustedCaTagResource)
-		resources = append(resources, NewDhcpEnabledInterfaceAddressesAliasResource)
-		resources = append(resources, NewVssContextResource)
-		resources = append(resources, NewFileFilteringRuleResource)
-		resources = append(resources, NewLayer2EthernetRuleResource)
-		resources = append(resources, NewDefaultNatAddressAliasResource)
-		resources = append(resources, NewVirtualIpsNodeResource)
-		resources = append(resources, NewSingleSensorResource)
-		resources = append(resources, NewKnownHostResource)
-		resources = append(resources, NewCloudAutoScaledGroupResource)
-		resources = append(resources, NewRegexpSituationParameterValueResource)
-		resources = append(resources, NewAlertChainResource)
-		resources = append(resources, NewIpv6NatRuleResource)
-		resources = append(resources, NewInternalGatewayCertificateResource)
-		resources = append(resources, NewRoleResource)
-		resources = append(resources, NewProtocolAgentResource)
-		resources = append(resources, NewIpsIpv6AccessRuleResource)
-		resources = append(resources, NewKnownHostListResource)
-		resources = append(resources, NewApplicationGroupTagResource)
-		resources = append(resources, NewArchiveLogTaskResource)
-		resources = append(resources, NewUrlListSituationResource)
-		resources = append(resources, NewIpv4AddressSituationParameterValueResource)
-		resources = append(resources, NewBookmarkResource)
-		resources = append(resources, NewSystemSnapshotResource)
-		resources = append(resources, NewLinkSelectionValueResource)
-		resources = append(resources, NewUrlCategoryRiskTagResource)
-		resources = append(resources, NewInspectionExceptionRuleResource)
-		resources = append(resources, NewGeolocationResource)
-		resources = append(resources, NewCategoryGroupTagResource)
-		resources = append(resources, NewSginfoTaskResource)
-		resources = append(resources, NewQosLimitRuleResource)
-		resources = append(resources, NewInternalUserDomainResource)
-		resources = append(resources, NewReportOperationResource)
-		resources = append(resources, NewLayer2PolicyResource)
-		resources = append(resources, NewCustomAlertResource)
-		resources = append(resources, NewUrlCategoryGroupTagResource)
-		resources = append(resources, NewL2InterfaceTemplatePolicyResource)
-		resources = append(resources, NewRuleValidityTimeResource)
-		resources = append(resources, NewConnectionTypeResource)
-		resources = append(resources, NewInspectionSituationResource)
-		resources = append(resources, NewCheckExpirationOfOneTimePasswordsForNgfwEnginesTaskResource)
-		resources = append(resources, NewDataContextResource)
-		resources = append(resources, NewAdministratorResource)
-		resources = append(resources, NewInternalUserGroupResource)
-		resources = append(resources, NewRouteBasedVpnTunnelSideResource)
-		resources = append(resources, NewApplianceSwitchModuleResource)
-		resources = append(resources, NewHttpProxyResource)
-		resources = append(resources, NewL2fwInterfaceIpv6AccessRuleResource)
-		resources = append(resources, NewMacAddressResource)
-		resources = append(resources, NewValidDhcpServersAliasResource)
-		resources = append(resources, NewL2fwInterfaceIpv4AccessRuleResource)
-		resources = append(resources, NewCloudSingleFirewallResource)
-		resources = append(resources, NewPostQuantumPresharedKeyResource)
-		resources = append(resources, NewEcaClientConfigurationResource)
-		resources = append(resources, NewUrlListSituationParameterValueResource)
-		resources = append(resources, NewSandboxServiceResource)
-		resources = append(resources, NewFileFilteringSituationResource)
-		resources = append(resources, NewInspectedServiceResource)
-		resources = append(resources, NewUpdatePackageResource)
-		resources = append(resources, NewInternalPostQuantumPresharedKeyResource)
-		resources = append(resources, NewCaCheckerTaskResource)
-		resources = append(resources, NewTlsInspectionPolicyResource)
-		resources = append(resources, NewTlsServerCredentialsResource)
-		resources = append(resources, NewInspectionTemplatePolicyResource)
-		resources = append(resources, NewDeleteLogTaskResource)
-		resources = append(resources, NewL2fwInterfaceEthernetRuleResource)
-		resources = append(resources, NewFirewallAlertResource)
-		resources = append(resources, NewTlsProfileResource)
-		resources = append(resources, NewVssContainerNodeResource)
-		resources = append(resources, NewDeleteCounterDataTaskResource)
-		resources = append(resources, NewVulnerabilityResource)
-		resources = append(resources, NewReportTemplateResource)
-		resources = append(resources, NewLoggingFieldResolverResource)
-		resources = append(resources, NewServerPoolResource)
 		resources = append(resources, NewLogoFileResource)
-		resources = append(resources, NewLocalClusterCviAliasResource)
-		resources = append(resources, NewSensorClusterResource)
-		resources = append(resources, NewLayer2TemplatePolicyResource)
-		resources = append(resources, NewWebSiteAccessSituationParameterValueResource)
-		resources = append(resources, NewBrowserColumnsResource)
-		resources = append(resources, NewApplicationSituationContextResource)
-		resources = append(resources, NewSituationContextGroupResource)
-		resources = append(resources, NewNotBrowsedLdapUserResource)
-		resources = append(resources, NewLdapLessUserResource)
-		resources = append(resources, NewApplicationUsageGroupTagResource)
-		resources = append(resources, NewExternalLdapUserDomainResource)
-		resources = append(resources, NewUrlCategorySituationResource)
-		resources = append(resources, NewSidewinderLoggingProfileResource)
-		resources = append(resources, NewMasterEngineResource)
-		resources = append(resources, NewIpsEthernetRuleResource)
-		resources = append(resources, NewSslVpnWebServiceResource)
-		resources = append(resources, NewCertificateRevocationFetcherTaskResource)
-		resources = append(resources, NewTlsMatchSituationResource)
-		resources = append(resources, NewLoopbackEndpointResource)
-		resources = append(resources, NewUpdateServerProfileResource)
-		resources = append(resources, NewInspectionSituationContextResource)
-		resources = append(resources, NewVirtualFirewallResource)
-		resources = append(resources, NewCertificateInfoStoreCheckerTaskResource)
-		resources = append(resources, NewUrlListApplicationSituationResource)
-		resources = append(resources, NewLayer2SingleResource)
-		resources = append(resources, NewSslVpnLogonPageBackgroundResource)
-		resources = append(resources, NewEcaApplicationSituationResource)
-		resources = append(resources, NewSshHostKeyResource)
-		resources = append(resources, NewLocalClusterNdiForHbAliasResource)
-		resources = append(resources, NewSandboxDataCenterResource)
-		resources = append(resources, NewPlainSituationParameterValueResource)
-		resources = append(resources, NewFloatSituationParameterValueResource)
-		resources = append(resources, NewAdministratorManagementSystemTaskResource)
-		resources = append(resources, NewInternalGatewayCertificateRequestResource)
-		resources = append(resources, NewDeviceToolsProfileResource)
-		resources = append(resources, NewSmcCertificateAuthorityResource)
-		resources = append(resources, NewVssContextNodeResource)
-		resources = append(resources, NewEcaEndpointSettingsResource)
-		resources = append(resources, NewEthernetServiceResource)
-		resources = append(resources, NewThirdPartyLoggingProfileResource)
-		resources = append(resources, NewVirtualPhysicalInterfaceResource)
-		resources = append(resources, NewVulnerabilityImpactTagResource)
-		resources = append(resources, NewEcaOperatingSystemSituationResource)
-		resources = append(resources, NewFirewallNodeResource)
-		resources = append(resources, NewMultiContactAddressResource)
-		resources = append(resources, NewLayer2Ipv6AccessRuleResource)
-		resources = append(resources, NewLldpProfileResource)
-		resources = append(resources, NewValidmVpnDhcpEnabledInterfaceAddressesAliasResource)
-		resources = append(resources, NewIntegratedUserIdServiceResource)
-		resources = append(resources, NewInterfaceNicXIpAliasResource)
-		resources = append(resources, NewSpecificPlatformTagResource)
-		resources = append(resources, NewSslVpnZipFileResource)
-		resources = append(resources, NewUserIdServiceResource)
-		resources = append(resources, NewLinkUsageProfileResource)
-		resources = append(resources, NewDeleteOldSnapshotsTaskResource)
-		resources = append(resources, NewSslVpnSsoDomainResource)
-		resources = append(resources, NewPolicySnapshotResource)
-		resources = append(resources, NewBindingSetResource)
-		resources = append(resources, NewSidewinderTagResource)
-		resources = append(resources, NewUserResponseResource)
-		resources = append(resources, NewBookmarkGroupResource)
-		resources = append(resources, NewVirtualFirewallNodeResource)
-		resources = append(resources, NewNotSpecificSoftwareTagResource)
-		resources = append(resources, NewNotBrowsedLdapUserGroupResource)
-		resources = append(resources, NewConnectionSyncGroupResource)
-		resources = append(resources, NewSslVpnCompanyLogoResource)
-		resources = append(resources, NewOldExecutedTaskCleanerTaskResource)
-		resources = append(resources, NewPaParameterResource)
-		resources = append(resources, NewSubTlsMatchSituationResource)
-		resources = append(resources, NewLocalClusterAliasResource)
-		resources = append(resources, NewUserResponseEntryResource)
-		resources = append(resources, NewApplicationRiskTagResource)
-		resources = append(resources, NewApiClientResource)
-		resources = append(resources, NewFileFilteringPolicyResource)
-		resources = append(resources, NewQosClassResource)
+		resources = append(resources, NewKnownHostResource)
+		resources = append(resources, NewVssContainerNodeIscSettingsResource)
+		resources = append(resources, NewAlertChainRuleResource)
 		resources = append(resources, NewThreatSeekerServerResource)
-		resources = append(resources, NewInspectionGlobalRuleResource)
+		resources = append(resources, NewRegexpSituationParameterValueResource)
+		resources = append(resources, NewEcaUserDomainResource)
+		resources = append(resources, NewInspectionExceptionRuleResource)
+		resources = append(resources, NewApplicationExpressionSituationParameterValueResource)
+		resources = append(resources, NewL2InterfacePolicyResource)
+		resources = append(resources, NewCertificateInfoStoreCheckerTaskResource)
+		resources = append(resources, NewLoopbackEndpointResource)
+		resources = append(resources, NewInspectionTemplatePolicyResource)
+		resources = append(resources, NewPolicySnapshotResource)
+		resources = append(resources, NewPlainSituationParameterValueResource)
+		resources = append(resources, NewVirtualResourceResource)
+		resources = append(resources, NewInternalFileResource)
+		resources = append(resources, NewIntegratedUserIdServiceResource)
+		resources = append(resources, NewCorrelationSituationContextResource)
+		resources = append(resources, NewL2InterfaceTemplatePolicyResource)
+		resources = append(resources, NewApplicationUsageGroupTagResource)
+		resources = append(resources, NewConnectionTypeResource)
+		resources = append(resources, NewInternalGatewayCertificateResource)
+		resources = append(resources, NewLocalClusterNdiOnlyAliasResource)
+		resources = append(resources, NewVpnTrafficSelectorResource)
+		resources = append(resources, NewTrustedUpdateCertificateResource)
+		resources = append(resources, NewUrlListSituationParameterValueResource)
+		resources = append(resources, NewSslVpnServiceProfileResource)
+		resources = append(resources, NewValidmVpnDhcpServersAliasResource)
+		resources = append(resources, NewBookmarkGroupResource)
+		resources = append(resources, NewServerPoolResource)
+		resources = append(resources, NewPaParameterResource)
+		resources = append(resources, NewLayer2FirewallNodeResource)
+		resources = append(resources, NewSpecificSoftwareTagResource)
+		resources = append(resources, NewCustomAlertResource)
+		resources = append(resources, NewCategoryGroupTagResource)
+		resources = append(resources, NewApplicationSituationContextResource)
+		resources = append(resources, NewSslVpnSsoDomainResource)
+		resources = append(resources, NewCloudSingleFirewallResource)
+		resources = append(resources, NewWebSiteAccessSituationParameterValueResource)
+		resources = append(resources, NewDnsRelayProfileResource)
+		resources = append(resources, NewEthernetServiceResource)
+		resources = append(resources, NewSslVpnZipFileResource)
+		resources = append(resources, NewSubLayer2PolicyResource)
+		resources = append(resources, NewLocalClusterDynamicInterfaceAliasResource)
+		resources = append(resources, NewManagementServerResource)
+		resources = append(resources, NewSubTlsMatchSituationResource)
+		resources = append(resources, NewVirtualFirewallResource)
+		resources = append(resources, NewReportOperationResource)
+		resources = append(resources, NewTlsProfileResource)
+		resources = append(resources, NewUrlListApplicationSituationResource)
+		resources = append(resources, NewAdministratorManagementSystemTaskResource)
+		resources = append(resources, NewCaCheckerTaskResource)
+		resources = append(resources, NewThirdPartyLoggingProfileResource)
+		resources = append(resources, NewHardwareTagResource)
+		resources = append(resources, NewOldExecutedTaskCleanerTaskResource)
+		resources = append(resources, NewVpnCertificateAuthorityResource)
+		resources = append(resources, NewReportTemplateResource)
+		resources = append(resources, NewWebAuthenticationFileResource)
+		resources = append(resources, NewLayer2EthernetRuleResource)
+		resources = append(resources, NewIpsEthernetRuleResource)
+		resources = append(resources, NewApplicationGroupTagResource)
+		resources = append(resources, NewExportLogTaskResource)
+		resources = append(resources, NewValidmVpnDhcpAddressPoolsAliasResource)
+		resources = append(resources, NewImageFileResource)
+		resources = append(resources, NewIpv6NatRuleResource)
+		resources = append(resources, NewIpsPolicyResource)
+		resources = append(resources, NewEthernetServiceGroupResource)
+		resources = append(resources, NewIpsTemplatePolicyResource)
+		resources = append(resources, NewQosClassResource)
+		resources = append(resources, NewSandboxServiceResource)
+		resources = append(resources, NewUrlCategorySituationResource)
+		resources = append(resources, NewSystemSnapshotCheckerTaskResource)
+		resources = append(resources, NewTrustedCertificateAuthorityResource)
+		resources = append(resources, NewDeleteLogTaskResource)
+		resources = append(resources, NewCheckExpirationOfOneTimePasswordsForNgfwEnginesTaskResource)
+		resources = append(resources, NewInspectedServiceResource)
+		resources = append(resources, NewUrlCategoryRiskTagResource)
+		resources = append(resources, NewSigningCertificateAuthorityResource)
+		resources = append(resources, NewInterfaceNicXNetAliasResource)
+		resources = append(resources, NewInternalPostQuantumPresharedKeyResource)
+		resources = append(resources, NewReferenceSituationParameterValueResource)
+		resources = append(resources, NewLoggingFieldResolverResource)
+		resources = append(resources, NewApplicationUsageTagResource)
+		resources = append(resources, NewUrlCategoryGroupTagResource)
 		resources = append(resources, NewLayer2ClusterResource)
 		resources = append(resources, NewIdsAlertResource)
-		resources = append(resources, NewEthernetServiceGroupResource)
-		resources = append(resources, NewSystemSnapshotCheckerTaskResource)
-		resources = append(resources, NewCustomPropertiesProfileResource)
-		resources = append(resources, NewWebAuthenticationFileResource)
-		resources = append(resources, NewVirtualIpsResource)
-		resources = append(resources, NewVssContainerNodeIscSettingsResource)
-		resources = append(resources, NewOverviewTemplateResource)
+		resources = append(resources, NewExternalLdapUserDomainResource)
+		resources = append(resources, NewSslVpnWebServiceResource)
+		resources = append(resources, NewLayer2TemplatePolicyResource)
+		resources = append(resources, NewInternalGatewayCertificateRequestResource)
+		resources = append(resources, NewInterfaceNicXIpAliasResource)
+		resources = append(resources, NewApplianceSwitchModuleResource)
 		resources = append(resources, NewInspectionSituationParameterValueResource)
-		resources = append(resources, NewUpgradeNodeTaskResource)
-		resources = append(resources, NewSslVpnServiceProfileResource)
-		resources = append(resources, NewLayer2Ipv4AccessRuleResource)
-		resources = append(resources, NewWebAccessServerResource)
-		resources = append(resources, NewGatewaySettingsResource)
-		resources = append(resources, NewCloudFirewallNodeResource)
-		resources = append(resources, NewUserAlertCheckResource)
-		resources = append(resources, NewIpsNodeResource)
-		resources = append(resources, NewVpnCertificateAuthorityResource)
-		resources = append(resources, NewCategoryTagResource)
-		resources = append(resources, NewGatewayProfileResource)
-		resources = append(resources, NewScheduledTaskResource)
+		resources = append(resources, NewBooleanSituationParameterValueResource)
+		resources = append(resources, NewTlsMatchSituationContextResource)
+		resources = append(resources, NewInspectionGlobalRuleResource)
+		resources = append(resources, NewKnownHostListResource)
+		resources = append(resources, NewOpaqueSituationParameterValueResource)
+		resources = append(resources, NewTlsInspectionPolicyResource)
 		resources = append(resources, NewEcaApplicationCategoryTagResource)
-		resources = append(resources, NewWebswingUserFileCleanerTaskResource)
-		resources = append(resources, NewVirtualLayer2Resource)
-		resources = append(resources, NewSnmpAgentResource)
-		resources = append(resources, NewManagementServerResource)
-		resources = append(resources, NewMasterNodeResource)
+		resources = append(resources, NewEcaClientConfigurationResource)
 		resources = append(resources, NewSubL2InterfacePolicyResource)
-		resources = append(resources, NewAlertChainRuleResource)
+		resources = append(resources, NewVulnerabilityImpactTagResource)
+		resources = append(resources, NewUpdatePackageResource)
+		resources = append(resources, NewCountryIpListGroupTagResource)
+		resources = append(resources, NewDeviceToolsProfileResource)
+		resources = append(resources, NewAlertPolicyResource)
+		resources = append(resources, NewNotBrowsedLdapUserResource)
+		resources = append(resources, NewManagementServersAliasResource)
+		resources = append(resources, NewSingleSensorResource)
+		resources = append(resources, NewSituationParameterResource)
+		resources = append(resources, NewSituationContextGroupResource)
+		resources = append(resources, NewSensorClusterResource)
+		resources = append(resources, NewGatewaySettingsResource)
+		resources = append(resources, NewConfigurationSituationParameterValueResource)
+		resources = append(resources, NewSslVpnPortalResource)
+		resources = append(resources, NewApplicationTagResource)
+		resources = append(resources, NewNotSpecificPlatformTagResource)
+		resources = append(resources, NewRadiusServerResource)
+		resources = append(resources, NewSystemSnapshotResource)
+		resources = append(resources, NewClientGatewayResource)
+		resources = append(resources, NewUrlListSituationResource)
+		resources = append(resources, NewL2fwInterfaceIpv6AccessRuleResource)
+		resources = append(resources, NewLocalClusterNdiForMgtAliasResource)
+		resources = append(resources, NewLocalClusterNdiForHbAliasResource)
+		resources = append(resources, NewSpecificPlatformTagResource)
+		resources = append(resources, NewUpdateServerProfileResource)
+		resources = append(resources, NewArchiveLogTaskResource)
+		resources = append(resources, NewCorrelationSituationResource)
+		resources = append(resources, NewValidDhcpServersAliasResource)
+		resources = append(resources, NewTrafficCaptureTaskResource)
+		resources = append(resources, NewDeleteCounterDataTaskResource)
+		resources = append(resources, NewSituationTagResource)
+		resources = append(resources, NewUserIdServiceResource)
+		resources = append(resources, NewMasterEngineResource)
+		resources = append(resources, NewSshHostKeyResource)
+		resources = append(resources, NewVirtualPhysicalInterfaceResource)
+		resources = append(resources, NewUserResponseEntryResource)
+		resources = append(resources, NewLinkTypeResource)
+		resources = append(resources, NewLayer2Ipv4AccessRuleResource)
+		resources = append(resources, NewLocalClusterAliasResource)
+		resources = append(resources, NewIntegerSituationParameterValueResource)
+		resources = append(resources, NewSubIpv6FirewallPolicyResource)
+		resources = append(resources, NewCloudFirewallNodeResource)
+		resources = append(resources, NewSituationGroupTagResource)
+		resources = append(resources, NewWebauthHtmlPageResource)
+		resources = append(resources, NewBindingSetResource)
+		resources = append(resources, NewUserAlertCheckResource)
+		resources = append(resources, NewFileFilteringPolicyResource)
+		resources = append(resources, NewGatewayProfileResource)
+		resources = append(resources, NewFirewallNodeResource)
+		resources = append(resources, NewConnectionSyncGroupResource)
+		resources = append(resources, NewIpListGroupTagResource)
+		resources = append(resources, NewIpsIpv6AccessRuleResource)
+		resources = append(resources, NewRuleValidityTimeResource)
+		resources = append(resources, NewSandboxDataCenterResource)
+		resources = append(resources, NewNotBrowsedLdapUserGroupResource)
+		resources = append(resources, NewDeleteOldSnapshotsTaskResource)
+		resources = append(resources, NewLogServersAliasResource)
+		resources = append(resources, NewCertificateRenewalSystemTaskResource)
+		resources = append(resources, NewWebswingUserFileCleanerTaskResource)
+		resources = append(resources, NewVirtualIpsResource)
+		resources = append(resources, NewSslVpnIconFileResource)
+		resources = append(resources, NewFilterExpressionTagResource)
+		resources = append(resources, NewL2fwInterfaceIpv4AccessRuleResource)
+		resources = append(resources, NewSubIpsPolicyResource)
+		resources = append(resources, NewEcaStringSituationParameterValueResource)
+		resources = append(resources, NewTrustedUpdateCertificateAuthorityResource)
+		resources = append(resources, NewEcaApplicationSituationResource)
+		resources = append(resources, NewMultiContactAddressResource)
+		resources = append(resources, NewInternalUserDomainResource)
+		resources = append(resources, NewVssContainerNodeResource)
+		resources = append(resources, NewDhcpEnabledInterfaceAddressesAliasResource)
+		resources = append(resources, NewSslVpnCompanyLogoResource)
+		resources = append(resources, NewVirtualIpsNodeResource)
+		resources = append(resources, NewAlertChainResource)
+		resources = append(resources, NewHttpProxyResource)
+		resources = append(resources, NewNotSpecificSoftwareTagResource)
+		resources = append(resources, NewDataContextResource)
+		resources = append(resources, NewFileFilteringRuleResource)
+		resources = append(resources, NewProtocolAgentResource)
+		resources = append(resources, NewSnmpAgentResource)
+		resources = append(resources, NewDefaultNatAddressAliasResource)
+		resources = append(resources, NewApiClientResource)
+		resources = append(resources, NewSslVpnv2PortalPolicyResource)
+		resources = append(resources, NewVirtualFirewallNodeResource)
+		resources = append(resources, NewSslVpnLogonPageBackgroundResource)
+		resources = append(resources, NewLayer2Ipv6AccessRuleResource)
+		resources = append(resources, NewFloatSituationParameterValueResource)
+		resources = append(resources, NewEcaApplicationUsageGroupTagResource)
+		resources = append(resources, NewThirdPartyProbingProfileResource)
+		resources = append(resources, NewCategoryTagResource)
 		resources = append(resources, NewLogFieldSituationParameterValueResource)
+		resources = append(resources, NewPostQuantumPresharedKeyResource)
+		resources = append(resources, NewQosLimitRuleResource)
+		resources = append(resources, NewRouteBasedVpnTunnelSideResource)
+		resources = append(resources, NewAdministratorResource)
+		resources = append(resources, NewUpgradeNodeTaskResource)
+		resources = append(resources, NewCertificateRevocationFetcherTaskResource)
+		resources = append(resources, NewVssContextNodeResource)
+		resources = append(resources, NewCountryIpListResource)
+		resources = append(resources, NewBinarySituationParameterValueResource)
+		resources = append(resources, NewFileFilteringCompatibilityTagResource)
+		resources = append(resources, NewCloudAutoScaledGroupResource)
+		resources = append(resources, NewApplicationRiskTagResource)
+		resources = append(resources, NewSginfoTaskResource)
+		resources = append(resources, NewSidewinderLoggingProfileResource)
+		resources = append(resources, NewL2fwInterfaceEthernetRuleResource)
+		resources = append(resources, NewInspectionSituationResource)
+		resources = append(resources, NewVssContextResource)
 		resources = append(resources, NewVirtualFirewallLayer2NodeResource)
+		resources = append(resources, NewOverviewTemplateResource)
+		resources = append(resources, NewMacAddressResource)
+		resources = append(resources, NewLayer2PolicyResource)
+		resources = append(resources, NewMasterNodeResource)
+		resources = append(resources, NewLocalClusterNdiIpv6OnlyAliasResource)
+		resources = append(resources, NewVirtualLayer2Resource)
+		resources = append(resources, NewMiniReportResource)
+		resources = append(resources, NewFilterSituationParameterValueResource)
+		resources = append(resources, NewQosPolicyResource)
+		resources = append(resources, NewAccessControlListResource)
+		resources = append(resources, NewWebAccessServerResource)
+		resources = append(resources, NewDynamicNetlinkResource)
+		resources = append(resources, NewSmcCertificateAuthorityResource)
+		resources = append(resources, NewSidewinderTagResource)
+		resources = append(resources, NewStringSituationParameterValueResource)
+		resources = append(resources, NewInspectionSituationContextResource)
+		resources = append(resources, NewGeolocationResource)
+		resources = append(resources, NewLldpProfileResource)
+		resources = append(resources, NewStringListSituationParameterValueResource)
+		resources = append(resources, NewLocalClusterCviAliasResource)
+		resources = append(resources, NewIpsNodeResource)
+		resources = append(resources, NewUserResponseResource)
+		resources = append(resources, NewBrowserColumnsResource)
+		resources = append(resources, NewSnortConfigFileResource)
+		resources = append(resources, NewInternalUserGroupResource)
+		resources = append(resources, NewScheduledTaskResource)
+		resources = append(resources, NewVulnerabilityResource)
+		resources = append(resources, NewFirewallAlertResource)
+		resources = append(resources, NewPdfTemplateResource)
+		resources = append(resources, NewLinkUsageProfileResource)
+		resources = append(resources, NewExternalLdapUserGroupResource)
+		resources = append(resources, NewLayer2SingleResource)
+		resources = append(resources, NewTrustedCaTagResource)
+		resources = append(resources, NewIpv4AddressSituationParameterValueResource)
+		resources = append(resources, NewLdapLessUserResource)
+		resources = append(resources, NewExternalLdapUserResource)
+		resources = append(resources, NewSshProfileResource)
+		resources = append(resources, NewSidewinderLoggingProfileSettingsResource)
+		resources = append(resources, NewLogicalOperatorSituationParameterValueResource)
+		resources = append(resources, NewEcaOperatingSystemSituationResource)
+		resources = append(resources, NewTlsMatchSituationResource)
+		resources = append(resources, NewFileFilteringSituationResource)
+		resources = append(resources, NewTlsServerCredentialsResource)
+		resources = append(resources, NewVulnerabilityTypeTagResource)
+		resources = append(resources, NewBookmarkResource)
+		resources = append(resources, NewRoleResource)
+		resources = append(resources, NewValidmVpnDhcpEnabledInterfaceAddressesAliasResource)
+		resources = append(resources, NewEcaEndpointSettingsResource)
+		resources = append(resources, NewDynamicInterfaceAliasResource)
+		resources = append(resources, NewLinkSelectionValueResource)
+		resources = append(resources, NewLdaplessUserGroupResource)
 	}
 	return resources
 }
